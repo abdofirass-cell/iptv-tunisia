@@ -1,0 +1,30 @@
+#EXTM3U
+
+##########################################################
+# Playlist Officielle Tunisie – Auto Update Kodi
+# Sources officielles YouTube uniquement
+##########################################################
+
+#EXTINF:-1 tvg-id="Wataniya1" tvg-logo="https://i.imgur.com/M9sYhOj.png" group-title="Tunisie",El Wataniya 1 (Officiel)
+https://www.youtube.com/@wataniya1/live
+
+#EXTINF:-1 tvg-id="Wataniya2" tvg-logo="https://i.imgur.com/x6qCIVG.png" group-title="Tunisie",El Wataniya 2 (Officiel)
+https://www.youtube.com/@wataniya2/live
+
+#EXTINF:-1 tvg-id="ElHiwar" tvg-logo="https://i.imgur.com/32xGYh3.png" group-title="Tunisie",El Hiwar Ettounsi (Officiel)
+https://www.youtube.com/@elhiwarettounsiTV/live
+
+#EXTINF:-1 tvg-id="Nessma" tvg-logo="https://i.imgur.com/SlwV0J7.png" group-title="Tunisie",Nessma TV (Officiel – Pas de Live)
+https://www.youtube.com/@nessmaofficial
+
+#EXTINF:-1 tvg-id="Attessia" tvg-logo="https://i.imgur.com/9eQWmNf.png" group-title="Tunisie",Attessia TV (Officiel)
+https://www.youtube.com/@AttessiaTV/live
+
+#EXTINF:-1 tvg-id="Hannibal" tvg-logo="https://i.imgur.com/HK7Vy1F.png" group-title="Tunisie",Hannibal TV (Officiel)
+https://www.youtube.com/@HannibalTVOfficiel/live
+
+#EXTINF:-1 tvg-id="Tounesna" tvg-logo="https://i.imgur.com/zp7aRVV.png" group-title="Tunisie",Tounesna TV (Officiel)
+https://www.youtube.com/@tounesnatt/live
+
+#EXTINF:-1 tvg-id="Janoubiya" tvg-logo="https://i.imgur.com/B1vmPtv.png" group-title="Tunisie",Al Janoubiya TV (Officiel)
+https://www.youtube.com/@aljanoubiya-tv/live
